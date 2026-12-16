@@ -11,8 +11,8 @@
 #define XSQLITE_CONFIG_HPP
 
 // Project version
-#define XSQLITE_VERSION_MAJOR 0
-#define XSQLITE_VERSION_MINOR 11
+#define XSQLITE_VERSION_MAJOR 1
+#define XSQLITE_VERSION_MINOR 0
 #define XSQLITE_VERSION_PATCH 0
 
 // Composing the version string from major, minor and patch
